@@ -45,7 +45,7 @@
               </div>
             </div>
           </li>
-          <li class="item"><a class="link" href="#">Prices</a></li>
+          <li class="item"><a class="link" href="#prices">Prices</a></li>
           <li class="item"><a class="link" href="#location">Location</a></li>
         </ul>
       </nav>
@@ -54,7 +54,7 @@
         <summary aria-label="Menu">&#9776;</summary>
         <nav aria-label="Mobile">
           <a href="#">Services</a>
-          <a href="#">Prices</a>
+          <a href="#prices">Prices</a>
           <a href="#location">Location</a>
         </nav>
       </details>
@@ -71,6 +71,15 @@
 
   <main>
     <img class="photo" src="images/photo.jpg" width="2000" height="1333" alt="Black and white photo of a person with a textured haircut, looking down">
+    <section class="section" id="prices">
+      <p class="label">Prices</p>
+      <h2>Cuts</h2>
+      <ul class="prices">
+        <li><span>Standard fade</span><span>$20</span></li>
+        <li><span>Texturized scissor cut</span><span>$30</span></li>
+      </ul>
+    </section>
+
     <section class="section" id="book">
       <p class="label">Appointments</p>
       <h2>Book an appointment</h2>
@@ -88,7 +97,7 @@
           <p class="label">Time</p>
           <div class="times" id="times"></div>
           <label class="field">Service
-            <select name="service"><option>Haircut</option><option>Fade</option></select>
+            <select name="service"><option value="standard fade">Standard fade, $20</option><option value="texturized scissor cut">Texturized scissor cut, $30</option></select>
           </label>
           <label class="field">Name<input name="name" autocomplete="name" required></label>
           <button class="submit">Text my request</button>
