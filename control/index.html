@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>DC Cuts Control</title>
+  <link rel="stylesheet" href="../css/control.css">
+</head>
+<body>
+  <main>
+    <h1>Control</h1>
+    <p>Tap a day to mark it booked. Tap it again to open it up.</p>
+    <form id="unlock">
+      <label>Password<input name="password" type="password" inputmode="numeric" required></label>
+      <button class="primary">Open</button>
+    </form>
+    <div id="panel" hidden>
+    <div class="month">
+      <button type="button" id="prev" aria-label="Previous month">&#8249;</button>
+      <h2 id="month" aria-live="polite"></h2>
+      <button type="button" id="next" aria-label="Next month">&#8250;</button>
+    </div>
+    <div class="week" aria-hidden="true"><span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span></div>
+    <div class="days" id="days"></div>
+    </div>
+    <p id="status" role="status"></p>
+  </main>
+
+  <script src="../js/config.js"></script>
+  <script src="../js/control.js"></script>
+</body>
+</html>

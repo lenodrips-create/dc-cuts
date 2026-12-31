@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DC Cuts</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="head">
+    <header class="bar">
+      <nav aria-label="Main">
+        <ul class="links" style="height: 100%">
+          <li class="item">
+            <a class="link" href="#">Services</a>
+            <div class="panel">
+              <div>
+                <div class="cols">
+                  <ul class="big">
+                    <li><a href="#">Haircuts</a></li>
+                    <li><a href="#">Fades</a></li>
+                    <li><a href="#">All Services</a></li>
+                  </ul>
+                  <div>
+                    <h2>Hair</h2>
+                    <ul>
+                      <li><a href="#">Skin Fade</a></li>
+                      <li><a href="#">Taper</a></li>
+                      <li><a href="#">Scissor Cut</a></li>
+                      <li><a href="#">Line Up</a></li>
+                    </ul>
+                  </div>
+                  <div>
+                    <h2>Beard</h2>
+                    <ul>
+                      <li><a href="#">Shape Up</a></li>
+                      <li><a href="#">Hot Towel Shave</a></li>
+                    </ul>
+                  </div>
+                  <a class="feature" href="#">
+                    <img src="images/logo.jpg" alt="">
+                    The DC Cuts chair
+                  </a>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li class="item"><a class="link" href="#">Prices</a></li>
+          <li class="item"><a class="link" href="#location">Location</a></li>
+        </ul>
+      </nav>
+
+      <details class="menu">
+        <summary aria-label="Menu">&#9776;</summary>
+        <nav aria-label="Mobile">
+          <a href="#">Services</a>
+          <a href="#">Prices</a>
+          <a href="#location">Location</a>
+        </nav>
+      </details>
+
+      <a class="logo" href="#" aria-label="DC Cuts home">
+        <img src="images/logo.jpg" alt="DC Cuts">
+      </a>
+
+      <a class="book" href="#book" aria-label="Book an appointment">
+        <svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M4 9h16M9 13a3 3 0 0 0 6 0"/></svg>
+      </a>
+    </header>
+  </div>
+
+  <main>
+    <img class="photo" src="images/photo.jpg" width="2000" height="1333" alt="Black and white photo of a person with a textured haircut, looking down">
+    <section class="section" id="book">
+      <p class="label">Appointments</p>
+      <h2>Book an appointment</h2>
+      <form class="booking">
+        <div>
+          <div class="month">
+            <button type="button" id="prev" aria-label="Previous month">&#8249;</button>
+            <h3 id="month" aria-live="polite"></h3>
+            <button type="button" id="next" aria-label="Next month">&#8250;</button>
+          </div>
+          <div class="week" aria-hidden="true"><span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span></div>
+          <div class="days" id="days"></div>
+        </div>
+        <div>
+          <p class="label">Time</p>
+          <div class="times" id="times"></div>
+          <label class="field">Service
+            <select name="service"><option>Haircut</option><option>Fade</option></select>
+          </label>
+          <label class="field">Name<input name="name" autocomplete="name" required></label>
+          <button class="submit">Text my request</button>
+          <p class="status" id="status" role="status"></p>
+        </div>
+      </form>
+    </section>
+
+    <section class="section location" id="location">
+      <p class="label">Greencastle, PA</p>
+      <h2>Address will be shared once you’ve booked an appointment.</h2>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Greencastle%2C+PA" target="_blank" rel="noopener">Open in Maps</a>
+    </section>
+  </main>
+
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+* { box-sizing: border-box; }
+body { margin: 0; padding: 40px 20px; background: #0a0a0a; color: #fff; font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; }
+main { max-width: 520px; margin: 0 auto; }
+h1 { margin: 0 0 8px; font-size: 32px; font-weight: 400; }
+p { margin: 0 0 32px; color: #9a9a9a; font-size: 14px; }
+button { font: inherit; color: inherit; border: 0; cursor: pointer; }
+button:disabled { cursor: default; opacity: 0.25; }
+button:focus-visible { outline: 2px solid #3d9bff; outline-offset: 2px; }
+.month { display: flex; align-items: center; justify-content: space-between; margin-bottom: 20px; }
+.month h2 { margin: 0; font-size: 15px; font-weight: 500; text-transform: uppercase; }
+.month button { width: 44px; height: 44px; background: #1d1d1d; }
+.week, .days { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; }
+.week { margin-bottom: 8px; color: #9a9a9a; font-size: 12px; text-align: center; text-transform: uppercase; }
+.days button { aspect-ratio: 1; padding: 0; background: #1d1d1d; }
+.days button[aria-pressed="true"] { background: #fff; color: #0a0a0a; }
+#status { min-height: 1.5em; margin: 16px 0 0; color: #fff; }
+form { display: grid; gap: 14px; }
+label { font-size: 12px; text-transform: uppercase; }
+input { display: block; width: 100%; height: 46px; margin-top: 6px; padding: 0 12px; border: 0; background: #1d1d1d; color: #fff; font: inherit; font-size: 16px; }
+.primary { height: 48px; background: #fff; color: #0a0a0a; }
+[hidden] { display: none; }
+small { display: block; font-size: 9px; text-transform: uppercase; }
+/* Small accents in the logo's blue */
+.days button[aria-pressed="true"] { background: #1565d8; color: #fff; }
+.primary:hover { background: #1565d8; color: #fff; }
